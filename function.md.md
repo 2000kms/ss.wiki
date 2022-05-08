@@ -43,3 +43,8 @@
     listBurger의 실행화면입니다.<br>
     selectMenu에서 1번을 실행하면 listBurger 내부에서 readBurger를 3번 실행하게 되어, 버거의 정보가 출력됩니다.<br>
     ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/read_image.png)
+  * updateBurger.
+    updateBurger의 실행화면입니다. <br>
+    selectMenudptj 3번을 실행하면 listBurger를 실행하여 현재 저장된 버거의 정보를 보여주고, 원하는 버거의 정보를 수정합니다. <br> 
+    콰트로치즈와퍼의 정보를 수정하였습니다. <br>
+    ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/update_image.png)
