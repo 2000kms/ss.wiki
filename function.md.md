@@ -35,4 +35,4 @@
     readBurger는 selectMenu에서 1번 listBurger를 선택하면 실행할 수 있습니다. 
     readBurger는 특정 버거의 정보를 직관적으로 보여주는데, 사용자가 입력한 빵, 패티, 소스의 정보를 이용하여 햄버거의 모양으로 출력합니다. 
 ### 2. *실행 결과* <br>
-   
+ #### * **createBurger**
