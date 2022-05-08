@@ -1,6 +1,6 @@
 # 함수 기능 및 실행 결과<hr>
 ## 목차 <br>
-1. *함수 기능 설명*  <br>
+### 1. *함수 기능 설명*  <br>
  * **listBurger**   <br>
     listBurger는 사용자가 생성한 버거를 모두 확인할 수 있는 기능입니다  <br>
     selectMenu에서 1번을 눌러서 listBurger를 실행하면, listBurger는 하나하나의 버거의 정보를 <br>
@@ -34,5 +34,5 @@
     readBurger는 현재 프로그램에 저장된 버거 하나의 정보를 보여주는 기능입니다. <br>
     readBurger는 selectMenu에서 1번 listBurger를 선택하면 실행할 수 있습니다. <br>
     readBurger는 특정 버거의 정보를 직관적으로 보여주는데, 사용자가 입력한 빵, 패티, 소스의 정보를 이용하여 햄버거의 모양으로 출력합니다. <br>
-2. *실행 결과* <br>
+### 2. *실행 결과* <br>
    
