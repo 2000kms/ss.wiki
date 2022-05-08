@@ -34,8 +34,8 @@
     readBurger는 현재 프로그램에 저장된 버거 하나의 정보를 보여주는 기능입니다. 
     readBurger는 selectMenu에서 1번 listBurger를 선택하면 실행할 수 있습니다. 
     readBurger는 특정 버거의 정보를 직관적으로 보여주는데, 사용자가 입력한 빵, 패티, 소스의 정보를 이용하여 햄버거의 모양으로 출력합니다. 
-### 2. *실행 결과* <br>
- #### * **createBurger**
-    createBurger의 실행화면입니다.
-    selectMenu에서 2번을 3번 실행하여 버거를 3개 만들어 주었습니다. <hr> 
+### 2. *실행 결과*. 
+  * createBurger.
+    createBurger의 실행화면입니다.<br>
+    selectMenu에서 2번을 3번 실행하여 버거를 3개 만들어 주었습니다.<br> 
     ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/create_image.png)
