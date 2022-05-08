@@ -37,5 +37,5 @@
 ### 2. *실행 결과* <br>
  #### * **createBurger**
     createBurger의 실행화면입니다.
-    selectMenu에서 2번을 3번 실행하여 버거를 3개 만들어 주었습니다.
+    selectMenu에서 2번을 3번 실행하여 버거를 3개 만들어 주었습니다.  
     ![createBurger](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/create_image.png)
