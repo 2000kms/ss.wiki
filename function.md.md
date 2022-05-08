@@ -9,7 +9,6 @@
     (단, 사용자가 삭제한 버거의 number가 삭제되지 않으므로 버거의 개수와는 다를 수 있습니다.) <br>    
  * createBurger   <br>
     createBurger는 사용자가 직접 버거를 만들 수 있는 기능입니다  <br>
-  
  * updateBurger  
  * deleteBurger  
  * selectMenu 
