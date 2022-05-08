@@ -35,16 +35,21 @@
     readBurger는 selectMenu에서 1번 listBurger를 선택하면 실행할 수 있습니다. 
     readBurger는 특정 버거의 정보를 직관적으로 보여주는데, 사용자가 입력한 빵, 패티, 소스의 정보를 이용하여 햄버거의 모양으로 출력합니다. 
 ### 2. *실행 결과*. 
-  * createBurger.
+  * createBurger.<br>
     createBurger의 실행화면입니다.<br>
     selectMenu에서 2번을 3번 실행하여 버거를 3개 만들어 주었습니다. 
     ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/create_image.png)
-  * listBurger.
+  * listBurger.<br>
     listBurger의 실행화면입니다.<br>
     selectMenu에서 1번을 실행하면 listBurger 내부에서 readBurger를 3번 실행하게 되어, 버거의 정보가 출력됩니다.<br>
     ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/read_image.png)
-  * updateBurger.
+  * updateBurger.<br>
     updateBurger의 실행화면입니다. <br>
-    selectMenudptj 3번을 실행하면 listBurger를 실행하여 현재 저장된 버거의 정보를 보여주고, 원하는 버거의 정보를 수정합니다. <br> 
+    selectMenu의 3번을 실행하면 listBurger를 실행하여 현재 저장된 버거의 정보를 보여주고, 원하는 버거의 정보를 수정합니다. <br> 
     콰트로치즈와퍼의 정보를 수정하였습니다. <br>
     ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/update_image.png)
+   * deleteBurger.<br>
+    deleteBurger의 실행화면입니다. <br>
+    selectMenu의 4번을 실행하면 listBurger를 실행하여 현재 저장된 버거의 정보를 보여주고, 원하는 버거를 삭제합니다. <br>
+    베이컨치즈와퍼를 삭제하였습니다.  <br>
+    ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/delete_image.png)
