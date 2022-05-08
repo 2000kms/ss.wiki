@@ -7,7 +7,7 @@
     읽어오는 readBurger를 실행하여 버거의 정보를 확인할 수 있습니다  <br>
     또한, listBurger 메뉴를 실행하면 내가 만든 버거의 number를 알 수 있습니다  <br> 
     (단, 사용자가 삭제한 버거의 number가 삭제되지 않으므로 버거의 개수와는 다를 수 있습니다.) <br>    
- - createBurger   <br>
+ * createBurger   <br>
     createBurger는 사용자가 직접 버거를 만들 수 있는 기능입니다  <br>
   
  * updateBurger  
