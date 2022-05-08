@@ -37,5 +37,9 @@
 ### 2. *실행 결과*. 
   * createBurger.
     createBurger의 실행화면입니다.<br>
-    selectMenu에서 2번을 3번 실행하여 버거를 3개 만들어 주었습니다.<br> 
+    selectMenu에서 2번을 3번 실행하여 버거를 3개 만들어 주었습니다. 
     ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/create_image.png)
+  * listBurger.
+    listBurger의 실행화면입니다.<br>
+    selectMenu에서 1번을 실행하면 listBurger 내부에서 readBurger를 3번 실행하게 되어, 버거의 정보가 출력됩니다.<br>
+    ![](https://raw.githubusercontent.com/ossproject2022/burgerproject/main/screenshots/read_image.png)
