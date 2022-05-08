@@ -1,7 +1,7 @@
 <h1>함수 기능 및 실행 결과</h1><hr>
 <h2>목차</h2><hr>
 1. *함수 기능 설명*  <br>
- * ** listBurger**   <br>
+ * ** listBurger **   <br>
     listBurger는 사용자가 생성한 버거를 모두 확인할 수 있는 기능입니다  <br>
     selectMenu에서 1번을 눌러서 listBurger를 실행하면, listBurger는 하나하나의 버거의 정보를 <br>
     읽어오는 readBurger를 실행하여 버거의 정보를 확인할 수 있습니다  <br>
