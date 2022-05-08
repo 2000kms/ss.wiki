@@ -36,3 +36,6 @@
     readBurger는 특정 버거의 정보를 직관적으로 보여주는데, 사용자가 입력한 빵, 패티, 소스의 정보를 이용하여 햄버거의 모양으로 출력합니다. 
 ### 2. *실행 결과* <br>
  #### * **createBurger**
+    createBurger의 실행화면입니다.
+    selectMenu에서 2번을 3번 실행하여 버거를 3개 만들어 주었습니다.
+    ![createBurger](https://github.com/ossproject2022/burgerproject/blob/main/screenshots/create_image.png?raw=true)
