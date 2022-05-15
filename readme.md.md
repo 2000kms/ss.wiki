@@ -113,7 +113,7 @@ ___
 1. 프로그램 관리자  
 2. contributor로부터 pr 받아서 정보 수정
 3. **wiki** 내용 구성
-4. createBurger, readBurger, saveData, searchName, searchBurger 함수 관리  
+4. updateBurger, deleteBurger, loadData, searchPrice, burgerKing 함수 관리
        
  #### 김민상 ####
 학번 :  21900094  
@@ -121,5 +121,5 @@ ___
 역할 :  
 1. contributor   
 2. remote repository 정보 수정하여 pr 보내기  
-3. **"README.md"** 파일 관리
-4. updateBurger, deleteBurger, loadData, searchPrice, burgerKing 함수 관리  
+3. **"README.md"** 파일 관리  
+4. createBurger, readBurger, saveData, searchName, searchBurger 함수 관리    
