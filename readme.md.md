@@ -49,12 +49,17 @@ ___
    버거의 번호를 선택하고 선택하는 명령어 1을 누르면 버거가 삭제됩니다.  
    4번을 누르면 deleteBurger를 실행합니다.  
 * saveData()  
-  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/sava_data.jpeg?raw=true"></img>
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/sava_data.jpeg?raw=true"></img>.  
+  5번으로 데이터 저장
+  <img scr="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/sava_data1.jpeg?raw=true"></img>.  
+  로딩하여 saveData 작동 확인  
   버거 내역 burger.txt 파일에 저장  
   버거의 이름, 가격, 빵의 종류, 패티의 종류, 소스의 종류를 텍스트 파일에 저장합니다.  
   main함수에 저장되어 있던 데이터를 burger.txt 파일에 저장합니다.  
   5번을 누르면 saveData를 실행합니다.  
-* loadData()  
+* loadData()   
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/sava_data1.jpeg?raw=true"></img>.  
+  burger.txt 파일에서 데이터 load 하여 loadData 확인  
   burger.txt 파일에서 버거 정보 로딩  
   프로그램이 처음 시작될 때 자동으로 텍스트 파일에 저장된 버거의 정보를 로딩합니다.  
   burger.txt에 저장되어 있는 데이터를 로딩하여 버거의 정보를 불러옵니다.  
