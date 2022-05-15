@@ -96,7 +96,7 @@ ___
   사용자가 자신이 원하는 기능을 선택하여 실행할 수 있습니다.  
   단, 0을 누르면 프로그램이 종료됩니다!!  
 #### * burgerKing() <br>  
-  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_burger.jpeg?raw=true"></img>. 
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_burger.jpeg?raw=true"></img>.   
   9번 실행하여 burgerKing 확인  
   burgerking.txt에 있는 파일을 읽어들여서 버거킹에 실제로 존재하는 버거의 정보를 확인할 수 있습니다.  
   단, burgerKing메뉴는 사용자가 실행하는 데이터와 관련 없이 독립적으로 작동합니다.  
