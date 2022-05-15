@@ -49,6 +49,7 @@ ___
    버거의 번호를 선택하고 선택하는 명령어 1을 누르면 버거가 삭제됩니다.  
    4번을 누르면 deleteBurger를 실행합니다.  
 * saveData()  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/sava_data.jpeg?raw=true"></img>
   버거 내역 burger.txt 파일에 저장  
   버거의 이름, 가격, 빵의 종류, 패티의 종류, 소스의 종류를 텍스트 파일에 저장합니다.  
   main함수에 저장되어 있던 데이터를 burger.txt 파일에 저장합니다.  
