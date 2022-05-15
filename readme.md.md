@@ -2,14 +2,14 @@
 ## title: burger 관리 프로그램
 
 
-1. mini project 주제<br>
+### 1. mini project 주제<br>
 내 손안에서 언제든 버거를 만들고, 수정하고, 보고, 지울 수 있다면 얼마나 좋을까요 ?<br>
 내 손안의 버거킹 ! 서비스,  
 **햄버거 crud 프로그램**  입니다.
 
 ___
 
-2. mini project에 대한 소개<br>  
+### 2. mini project에 대한 소개<br>  
 버거킹에 있는 메뉴를 관리하는 project   
 + 햄버거의 메뉴를 crud기능,save file ,load file 등의 기능을 이용하여     
 **프로그램 관리자**가 메뉴의 수정 사항이 발생할 시 데이터를 관리할 수 있도록 하고,  
@@ -18,13 +18,13 @@ ___
 
 ___
 
-3. image <br>
+### 3. image <br>
  ![burger](https://user-images.githubusercontent.com/48049882/166153412-6b89246b-c449-4f38-b82e-894a4db9d244.jpg)
 
 특정 메뉴를 검색하여 찾을 수 있는 프로그램 제작
 
 ___
-4. mini project가 가지고 있는 기능 <br>  
+### 4. mini project가 가지고 있는 기능 <br>  
 버거킹에 있는 메뉴 관리하는 프로그램  
 * createBurger()  
   <img src ="screenshots/create_image.png"></img>
@@ -102,10 +102,10 @@ ___
   단, burgerKing메뉴는 사용자가 실행하는 데이터와 관련 없이 독립적으로 작동합니다.  
   9번을 누르면 burgerKing 메뉴를 실행하여 여러가지 버거의 정보를 확인할 수 있습니다.  
 ___
-5. 개발 환경 및 언어<br>  
+### 5. 개발 환경 및 언어<br>  
  Linux, c 언어  
 ___
-6. 팀 소개 및 팀원이 맡은 역할<br>  
+### 6. 팀 소개 및 팀원이 맡은 역할<br>  
  #### 이산하 ####  
 학번 :  21801047  
 전공 :  컴퓨터 공학과   
