@@ -65,27 +65,39 @@ ___
   burger.txt에 저장되어 있는 데이터를 로딩하여 버거의 정보를 불러옵니다.  
   프로그램이 시작되면 자동으로 실행되며, burger.txt 파일이 없는 경우 "파일 없음" 메시지를 출력합니다.  
 * listBurger()  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/read_image.png?raw=true"></img>.  
+  1번 실행하여 listBurger 확인  
   버거 list-up 
   listBurger method를 실행하면 버거 하나하나의 정보를 표시하는 readBurger를 실행하여, 버거의 종류를 확인합니다.  
   1번을 누르면 listBurger를 실행합니다.  
 * searchName()  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_name.jpeg?raw=true"></img>.  
+  6번 실행하여 searchName 확인  
   이름으로 버거 검색  
   원하는 버거의 이름으로 버거를 검색하는 기능입니다.  
   사용자가 입력한 단어가 포함되는 버거를 모두 보여줍니다.  
   6번을 누르면 searchName을 실행합니다.  
-* searchPrice() <br>
+* searchPrice() <br>  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_price.jpeg?raw=true"></img>.  
+  7번 실행하여 searchPrice 확인   
   가격으로 버거 검색--> 특정 범위 내 버거 검색  
   사용자가 버거를 가격으로 검색하기를 원하는 경우, 지불 가능한 최소 금액과 최대 금액을 검색하여 해당 범위에 포함되는 버거만 출력합니다.   
   7번을 누르면 searchPrice를 실행합니다.  
-* searchBurger() <br>
+* searchBurger() <br>  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_burger.jpeg?raw=true"></img>. 
+  8번 실행하여 searchBurger 확인  
   재료, 가격, 빵 종류 선택하여 버거 검색 가능  
   사용자가 버거에 포함된 재료를 이용하여 버거를 검색할 수 있습니다.   
   8번을 누르면 searchBurger를 실행합니다.   
-* selectMenu() <br>
+* selectMenu() <br>  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/select_menu.jpeg?raw=true"></img>.  
+  selectMenu 실행화면  
   crud, 검색, 저장 함수등 수행할 기능을 선택   
   사용자가 자신이 원하는 기능을 선택하여 실행할 수 있습니다.  
   단, 0을 누르면 프로그램이 종료됩니다!!  
-* burgerKing() <br>
+* burgerKing() <br>  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_burger.jpeg?raw=true"></img>. 
+  9번 실행하여 burgerKing 확인  
   burgerking.txt에 있는 파일을 읽어들여서 버거킹에 실제로 존재하는 버거의 정보를 확인할 수 있습니다.  
   단, burgerKing메뉴는 사용자가 실행하는 데이터와 관련 없이 독립적으로 작동합니다.  
   9번을 누르면 burgerKing 메뉴를 실행하여 여러가지 버거의 정보를 확인할 수 있습니다.  
