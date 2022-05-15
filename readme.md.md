@@ -78,13 +78,13 @@ ___
   사용자가 입력한 단어가 포함되는 버거를 모두 보여줍니다.  
   6번을 누르면 searchName을 실행합니다.  
 #### * searchPrice() <br>  
-  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_price.jpeg?raw=true"></img>.  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_price.jpeg?raw=true"></img>.   
   7번 실행하여 searchPrice 확인   
   가격으로 버거 검색--> 특정 범위 내 버거 검색  
   사용자가 버거를 가격으로 검색하기를 원하는 경우, 지불 가능한 최소 금액과 최대 금액을 검색하여 해당 범위에 포함되는 버거만 출력합니다.   
   7번을 누르면 searchPrice를 실행합니다.  
 #### * searchBurger() <br>  
-  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_burger.jpeg?raw=true"></img>. 
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/search_burger.jpeg?raw=true"></img>.  
   8번 실행하여 searchBurger 확인  
   재료, 가격, 빵 종류 선택하여 버거 검색 가능  
   사용자가 버거에 포함된 재료를 이용하여 버거를 검색할 수 있습니다.   
