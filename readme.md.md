@@ -27,31 +27,31 @@ ___
 ### 4. mini project가 가지고 있는 기능 <br>  
 버거킹에 있는 메뉴 관리하는 프로그램  
 #### * createBurger()  
-  <img src ="screenshots/create_image.png"></img>
+  <img src ="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/create_image.png?raw=true"></img>
   새로운 버거 생성
   버거의 이름, 가격과 빵,패티, 소스의 종류를 추가할 수 있습니다.  
   2번을 눌러 createBurger를 실행합니다.  
 #### * readBurger()  
-  <img src ="screenshots/read_image.png"></img>
+  <img src ="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/read_image.png?raw=true"></img>
   버거 정보 읽어들임. 
   특정 햄버거의 정보를 읽어들이는 기능입니다.  
   버거의 이름과 가격을 출력한 뒤, 사용자가 생성한 빵,패티,소스의 종류를 햄버거 모양으로 직관적으로 표시합니다. 
   1번을 누르면 listBurger가 readBurger를 실행합니다.     
 #### * updateBurger()  
-  <img src ="screenshots/update_image.png"></img> 
+  <img src ="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/update_image.png?raw=true"></img> 
   버거 정보 수정(이름, 가격, 빵 종류, 패티 종류, 소스 종류). 
   사용자가 자신이 원하는 대로 버거의 정보를 수정할 수 있습니다!  
   3번을 누르면 updateBurger를 실행합니다.  
 #### * deleteBurger()  
-  <img src ="screenshots/delete_image.png"></img>
+  <img src ="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/delete_image.png?raw=true"></img>
    버거 삭제
    사용자가 원하는 버거를 삭제합니다.  
    버거의 번호를 선택하고 선택하는 명령어 1을 누르면 버거가 삭제됩니다.  
    4번을 누르면 deleteBurger를 실행합니다.  
 #### * saveData()  
-  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/sava_data.jpeg?raw=true"></img>.  
+  <img src="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/sava_data1.jpeg?raw=true"></img>.  
   5번으로 데이터 저장
-  <img scr="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/sava_data1.jpeg?raw=true"></img>.  
+  <img scr="https://github.com/ossproject2022/burgerproject/blob/main/screenshots/save_data.jpeg?raw=true"></img>.  
   로딩하여 saveData 작동 확인  
   버거 내역 burger.txt 파일에 저장  
   버거의 이름, 가격, 빵의 종류, 패티의 종류, 소스의 종류를 텍스트 파일에 저장합니다.  
